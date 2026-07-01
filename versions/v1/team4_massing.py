@@ -73,8 +73,12 @@ def ensure_layer(key):
 
 def clear_layer(key):
     idx = doc.Layers.FindByFullPath(LAY[key][0], -1)
-    if idx >= 0:
-        for o in (doc.Objects.FindByLayer(doc.Layers[idx]) or []):
+    if idx < 0:
+        return
+    st = Rhino.DocObjects.ObjectEnumeratorSettings()
+    st.NormalObjects = True; st.HiddenObjects = True; st.LockedObjects = True
+    for o in list(doc.Objects.GetObjectList(st)):    # 先物化再删(含隐藏/锁定)，避免惰性枚举漏删
+        if o.Attributes.LayerIndex == idx:
             doc.Objects.Delete(o, True)
 
 def set_layer_visible(key, vis):

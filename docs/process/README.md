@@ -1,9 +1,6 @@
-# 过程截图 / Process screenshots
+# 过程与图 / Process & figures
 
-AI（Claude Code + Rhino-MCP）生成 team4 体量的**有序全过程**截图与动图。
-编号对应 [`../../DEVLOG.md`](../../DEVLOG.md) 的阶段。
+本版（v1）的全部图（各步骤截图、类型对比、过渡 GIF、语境图、模型）集中在
+[`../../versions/v1/`](../../versions/v1/)，迭代过程叙述见 [`../../DEVLOG.md`](../../DEVLOG.md)。
 
-顺序 / order：
-`01_locate_team4` → `02_boundary` → `03_offset` → `04_sdf_field` →
-`05_typeA_raw` → `06_typeA_clean` → `07_typeA_solid` → `08_types_contact` →
-`09_transition` → `10_context` → `11_ratio` → `12_reuse_ellipse`
+后续版本 v2、v3… 各自的过程图放在对应 `versions/vN/`。

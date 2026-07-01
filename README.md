@@ -29,11 +29,23 @@ Given one site boundary: setback → **signed-distance field** → **4 switchabl
 每个方案版本 = 一个 git **tag**（`v1`、`v2`…，不可变、有序），对应 [`versions/vN/`](versions/) 目录（冻结脚本 + 参数 + 中英文报告 + 各视角截图/GIF + 模型导出）。
 Each design version is an immutable, ordered git **tag**; artifacts live under `versions/vN/`.
 
-| 版本 | tag | 说明 | 状态 | 预览 |
+| 版本 | tag | 说明 | 状态 | 存档 |
 |---|---|---|---|---|
-| v1 | `v1` | SDF 基线：4 类型 + 过渡，退线 8m，SDF 渐变高 | 待老师评审 | [versions/v1](versions/v1) |
+| v1 | `v1` | SDF 基线：4 类型 + 过渡，退线 8m，SDF 渐变高 | 待老师评审 | [versions/v1](versions/v1) · [报告](versions/v1/report_zh.md) · [模型](models/v1) |
 
 > 老师拍板后，选定版本在此标注 ✅；其余版本永久保留以备追溯。
+
+### v1 预览 / Preview
+
+四种体量类型（平面）· 4 massing types
+![types](versions/v1/types_contact.png)
+
+类型间连续过渡 · continuous transition (ping-pong)
+![transition](versions/v1/transition.gif)
+
+| 落位语境 / in context | SDF 距离场 / field |
+|---|---|
+| ![context](versions/v1/context.png) | ![sdf](versions/v1/sdf_field.png) |
 
 ---
 
