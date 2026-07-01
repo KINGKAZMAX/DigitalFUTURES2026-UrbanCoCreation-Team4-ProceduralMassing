@@ -1,0 +1,32 @@
+{
+  "version": "v1",
+  "label": "SDF baseline",
+  "date": "2026-07-01",
+  "site": "team4 = Rhino layer 'site A' (DigitalFUTURES2026/0630/shanghai_site.3dm)",
+  "boundary": {
+    "source_layer": "site A::region",
+    "derivation": "boolean union of 50 plot curves -> single outer outline",
+    "area_m2": 138945,
+    "perimeter_m": 1799
+  },
+  "params": {
+    "SETBACK": 8.0,
+    "CELL": 6.0,
+    "HMIN": 9.0,
+    "HMAX": 66.0,
+    "HPOW": 0.85,
+    "HREF_FRAC": 0.55,
+    "N_TERRACE": 4,
+    "RATIO": [0.5, 0.5],
+    "TRANSITION": 0.5
+  },
+  "buildable_area_m2": 124793,
+  "sdf_depth_max_m": 131.7,
+  "output": {
+    "layers": ["team4_typeA", "team4_typeB", "team4_typeC", "team4_typeD", "team4_transition"],
+    "solids_total": 35,
+    "solids_closed": 35,
+    "invalid": 0,
+    "empty_or_degenerate": 0
+  }
+}

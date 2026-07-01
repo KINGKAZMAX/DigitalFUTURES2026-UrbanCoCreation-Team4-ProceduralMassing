@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+# Rhino
+*.3dmbak
+*.rhl
+# Python
+__pycache__/
+*.pyc
+# temp
+*.tmp
+~$*
